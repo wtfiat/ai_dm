@@ -1,0 +1,14 @@
+{
+  "name": "ai-dm-foundry-module",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/module.ts --bundle --format=esm --target=es2022 --outfile=dist/module.js",
+    "watch": "esbuild src/module.ts --bundle --format=esm --target=es2022 --outfile=dist/module.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.1",
+    "typescript": "^5.8.2"
+  }
+}

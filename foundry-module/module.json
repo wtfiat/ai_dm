@@ -1,0 +1,18 @@
+{
+  "id": "ai-dm-bridge",
+  "title": "AI Dungeon Master Bridge",
+  "description": "Sends Foundry VTT context to a local AI Dungeon Master service and posts the response back to chat.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "12"
+  },
+  "authors": [
+    {
+      "name": "Cascade"
+    }
+  ],
+  "esmodules": [
+    "dist/module.js"
+  ]
+}
